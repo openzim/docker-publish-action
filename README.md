@@ -1,5 +1,26 @@
 # docker-publish-action
 
+> [!CAUTION]
+> **This action is deprecated and unmaintained.**
+>
+> openZIM now builds and publishes its Docker images with a reusable workflow hosted in
+> [openzim/overview](https://github.com/openzim/overview/blob/main/.github/workflows/docker-publish.yaml),
+> built on the standard [`docker/*`](https://github.com/docker) actions. Unlike a composite action, it can
+> build each architecture on a **native runner** (no QEMU emulation) and merge the results into a single
+> multi-arch manifest.
+>
+> - **Documentation and migration guide**: [Publishing Docker images](https://github.com/openzim/overview/wiki/Publishing-Docker-images)
+> - **Sample migration**: [openzim/zimit#614](https://github.com/openzim/zimit/pull/614)
+>
+> Existing workflows won't break: the `v10` and `v11` tags keep working and are not going away. `v11` is a
+> documentation-only release carrying this notice, so there is nothing to upgrade to — but the action gets no
+> further development or fixes.
+>
+> If you are not part of openZIM, the reusable workflow above is tailored to our setup (ghcr.io only, fixed
+> secret names). Building directly on [`docker/metadata-action`](https://github.com/docker/metadata-action)
+> and [`docker/build-push-action`](https://github.com/docker/build-push-action) is likely a better starting
+> point.
+
 [![GitHub release](https://img.shields.io/github/release/openzim/docker-publish-action.svg)](https://github.com/openzim/docker-publish-action/releases/latest)
 [![GitHub marketplace](https://img.shields.io/badge/marketplace-docker--publish--action-blue?logo=github)](https://github.com/marketplace/actions/openzim-docker-publish-action)
 [![CI workflow](https://img.shields.io/github/workflow/status/openzim/docker-publish-action/CI?label=CI&logo=github)](https://github.com/openzim/docker-publish-action/actions?workflow=CI)

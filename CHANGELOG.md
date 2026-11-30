@@ -1,3 +1,13 @@
+# v11
+
+- **Deprecated**: this action is unmaintained as of November 2026. openZIM images are now built and
+  published by the reusable workflow in
+  [openzim/overview](https://github.com/openzim/overview/blob/main/.github/workflows/docker-publish.yaml) —
+  see [Publishing Docker images](https://github.com/openzim/overview/wiki/Publishing-Docker-images) for the
+  migration guide.
+- No functional change: `v11` is identical to `v10` except for this notice. Existing workflows keep working
+  and there is nothing to upgrade to.
+
 # v10
 
 - Defaults to ghcr.io only (removed docker.io from default)
