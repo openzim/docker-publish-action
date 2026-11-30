@@ -1,5 +1,5 @@
 name: Openzim Docker Publish Action
-description: Build and publish Docker Images to both Docker Hub and ghcr.
+description: "[DEPRECATED] Build and publish Docker Images to both Docker Hub and ghcr. Use openzim/overview's docker-publish reusable workflow instead."
 author: openzim
 branding:
   icon: package
